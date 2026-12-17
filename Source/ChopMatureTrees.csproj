@@ -2,7 +2,7 @@
   <PropertyGroup>
     <OutputPath>..\Assemblies</OutputPath>
     <TargetFramework>net10.0</TargetFramework>
-    <AssemblyTitle>Chop mature trees</AssemblyTitle>
+    <AssemblyTitle>Chop Mature Trees</AssemblyTitle>
     <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
     <AppendRuntimeIdentifierToOutputPath>false</AppendRuntimeIdentifierToOutputPath>
     <LangVersion>latest</LangVersion>

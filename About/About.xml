@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
   <packageId>BigS.ChopMatureTrees</packageId>
-  <name>Chop mature trees</name>
+  <name>Chop Mature Trees</name>
   <author>Big S</author>
   <description>Adds an order to chop only trees that are "ready to harvest" (99+ % grown).</description>
   <supportedVersions>
