@@ -4,5 +4,6 @@ set -e
 RIMWORLD_DIR=~/.steam/steam/steamapps/common/RimWorld
 
 ./build.sh
-cp . $RIMWORLD_DIR/Mods/BigS.ChopMatureTrees -r
-steam-run /bin/sh $RIMWORLD_DIR/start_RimWorld.sh -quicktest
+mkdir -p $RIMWORLD_DIR/Mods/BigS.ChopMatureTrees
+cp -r ./About ./Assemblies ./Patches $RIMWORLD_DIR/Mods/BigS.ChopMatureTrees
+steam-run $RIMWORLD_DIR/RimWorld -quicktest
