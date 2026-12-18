@@ -3,7 +3,7 @@
 
 A mod for [RimWorld](https://rimworldgame.com).
 
-Adds an order to chop only trees that are "ready to harvest" (99+ % grown).
+Adds an order to chop only mature trees that are "ready to harvest" (99% or fully grown).
 
 ![](About/Screenshot.png)
 

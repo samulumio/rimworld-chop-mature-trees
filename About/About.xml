@@ -3,7 +3,7 @@
   <packageId>BigS.ChopMatureTrees</packageId>
   <name>Chop Mature Trees</name>
   <author>Big S</author>
-  <description>Adds an order to chop only trees that are "ready to harvest" (99+ % grown).</description>
+  <description>Adds an order to chop only mature trees that are "ready to harvest" (99% or fully grown)..</description>
   <supportedVersions>
     <li>1.7</li>
     <li>1.6</li>
